@@ -18,14 +18,14 @@ A small, ad-free, account-free web app that collects positive news from establis
 
 ## How content is discovered and refreshed
 
-1. **Scheduled snapshot (GitHub Actions):** `.github/workflows/refresh.yml` runs `scripts/fetch_stories.py` every 20 minutes. The script reads public RSS feeds (no API keys, no accounts) from:
+1. **Scheduled snapshot:** a lightweight 20-minute scheduler runs `scripts/fetch_stories.py` (stdlib-only, no API keys, no accounts) and commits `data/stories.json` only when it changes. The script reads public RSS feeds from:
    - Good News Network — `https://www.goodnewsnetwork.org/feed/`
    - Reasons to be Cheerful — `https://reasonstobecheerful.world/feed/`
    - The Optimist Daily — `https://www.optimistdaily.com/feed/`
    - YES! Magazine — `https://www.yesmagazine.org/feed`
    - Good Good Good — `https://www.goodgoodgood.co/feed`
    
-   It strips HTML, drops outrage/tragedy headlines, de-duplicates by title and link, assigns a category, and writes `data/stories.json`. The Action commits the file only if it changed.
+   It strips HTML, drops outrage/tragedy headlines, de-duplicates by title and link, assigns a category, and writes `data/stories.json`.
 
 2. **Client-side live check:** when a visitor opens the page, `app.js` also asks the same feeds for newer items through the free `api.rss2json.com` CORS endpoint and merges any new stories not already in the snapshot. If that check is unavailable, the last snapshot still renders.
 
@@ -41,8 +41,9 @@ data/stories.json          generated snapshot of real stories + source status
 scripts/fetch_stories.py   RSS fetch, filter, dedupe, categorize (stdlib only)
 scripts/make_og.py         Open Graph image generator (Pillow)
 assets/og.png              1200x630 social card referencing Poidh #1627
-.github/workflows/refresh.yml  scheduled refresh
-claim/screenshot.png       screenshot of the live app used for the Poidh claim
+claim/screenshot.png       desktop screenshot of the live app used for the Poidh claim
+claim/mobile.png           mobile screenshot
+claim/feed.png             the good feed section
 ```
 
 ## Run locally
