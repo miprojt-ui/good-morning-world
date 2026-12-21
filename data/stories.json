@@ -1,0 +1,851 @@
+{
+  "generated_at": "2026-12-21T23:47:50.995885Z",
+  "sources": [
+    {
+      "name": "Good News Network",
+      "homepage": "https://www.goodnewsnetwork.org/",
+      "feed": "https://www.goodnewsnetwork.org/feed/",
+      "ok": true,
+      "count": 25,
+      "error": null
+    },
+    {
+      "name": "Reasons to be Cheerful",
+      "homepage": "https://reasonstobecheerful.world/",
+      "feed": "https://reasonstobecheerful.world/feed/",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "The Optimist Daily",
+      "homepage": "https://www.optimistdaily.com/",
+      "feed": "https://www.optimistdaily.com/feed/",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "name": "YES! Magazine",
+      "homepage": "https://www.yesmagazine.org/",
+      "feed": "https://www.yesmagazine.org/feed",
+      "ok": true,
+      "count": 25,
+      "error": null
+    },
+    {
+      "name": "Good Good Good",
+      "homepage": "https://www.goodgoodgood.co/",
+      "feed": "https://www.goodgoodgood.co/feed",
+      "ok": true,
+      "count": 25,
+      "error": null
+    }
+  ],
+  "total_fetched": 95,
+  "rejected_titles": 1,
+  "story_count": 80,
+  "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
+  "stories": [
+    {
+      "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
+      "link": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+      "summary": "In 2022, New Yorkers shared a meal on a city street. Now 30 cities have hosted their own ‘longest table.’",
+      "published_at": "2026-12-21T20:32:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "a173b3fa81",
+      "category": "Kindness"
+    },
+    {
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "summary": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventiona",
+      "published_at": "2026-12-21T19:30:28Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "02b545f26d",
+      "category": "Planet"
+    },
+    {
+      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+      "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+      "summary": "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with thei",
+      "published_at": "2026-12-21T16:40:35Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "685d37bd07",
+      "category": "Good News"
+    },
+    {
+      "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
+      "link": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+      "summary": "A barber in Brazil is helping children find the confidence to face the world again, one custom hairpiece at a time. Behind the chair and scissors for 9 years down in São Paulo, Francisco Oliveira has been creating custom",
+      "published_at": "2026-12-21T16:30:17Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "b8e5dbd594",
+      "category": "Kindness"
+    },
+    {
+      "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
+      "link": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+      "summary": "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district. Seven new designs joined five installations introduced last year, continuing a proj",
+      "published_at": "2026-12-21T14:00:49Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "633dd9b570",
+      "category": "Good News"
+    },
+    {
+      "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
+      "link": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+      "summary": "An autistic resident of Australia’s capital has recycled over 1 million glass bottles and metal cans to raise money for charity. Through his social enterprise “RecycleAbilities,” Ryan Gilligan has demonstrated that anyon",
+      "published_at": "2026-12-21T12:00:56Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "80e5038498",
+      "category": "Planet"
+    },
+    {
+      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+      "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made cross",
+      "published_at": "2026-12-21T08:00:20Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "0ef6a5dde3",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, December 21",
+      "link": "https://www.goodnewsnetwork.org/events061221/",
+      "summary": "Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures kn",
+      "published_at": "2026-12-21T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "88ba35012c",
+      "category": "Good News"
+    },
+    {
+      "title": "Host gifts, decoded: gifts to bring and gifts to ditch this season",
+      "link": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe the following scene is familiar to you: you’re at a gathering at a good friend or loved one’s home, and suddenly the doorbell rings, announcing the arrival of more guests. At th",
+      "published_at": "2026-12-21T00:00:58Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "9d6c5bab23",
+      "category": "Kindness"
+    },
+    {
+      "title": "Why surgical trainees could soon practice on 3D-printed body parts",
+      "link": "https://www.optimistdaily.com/2026/12/why-surgical-trainees-could-soon-practice-on-3d-printed-body-parts/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Ear, nose and throat surgery accounts for 22 percent of recorded 3D-printed model use in surgical training, more than any other specialty, according to a 2024 systematic review in the",
+      "published_at": "2026-12-21T00:00:03Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "98948552a5",
+      "category": "Good News"
+    },
+    {
+      "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+      "link": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+      "summary": "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible w",
+      "published_at": "2026-12-20T22:08:26Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "2ab74676f8",
+      "category": "Good News"
+    },
+    {
+      "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+      "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+      "summary": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season. The seasonal showcase released Wednesday features four star-forming regions of the unive",
+      "published_at": "2026-12-20T19:26:50Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d6842fb35d",
+      "category": "Planet"
+    },
+    {
+      "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+      "link": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+      "summary": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes. Researchers at Harv",
+      "published_at": "2026-12-20T17:21:55Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "b08151d141",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, December 20",
+      "link": "https://www.goodnewsnetwork.org/events061220/",
+      "summary": "23 years ago today, Gangs of New York premiered in theaters. Martin Scorsese’s colorful and gritty depiction of gangland violence among the poor immigrant residents of New York City’s Five Points received 10 Academy Awar",
+      "published_at": "2026-12-20T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "c3c6801095",
+      "category": "Good News"
+    },
+    {
+      "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+      "link": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+      "summary": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says noise sensitivity can be an “earl",
+      "published_at": "2026-12-19T21:24:54Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "7d90267170",
+      "category": "Health"
+    },
+    {
+      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
+      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrolog",
+      "published_at": "2026-12-19T20:54:38Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "dfd247e824",
+      "category": "Good News"
+    },
+    {
+      "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
+      "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
+      "summary": "Your weekly roundup of the best good news worth celebrating...",
+      "published_at": "2026-12-19T13:00:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "60193d089c",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, December 19",
+      "link": "https://www.goodnewsnetwork.org/events061219/",
+      "summary": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew that the Colonists weren’t going",
+      "published_at": "2026-12-19T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a840edd60c",
+      "category": "Good News"
+    },
+    {
+      "title": "After family estrangement, there is profound joy in ‘chosen family’",
+      "link": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
+      "summary": "In a guest essay, children’s rights activist Val Weisler describes the joy that can come with rebuilding a family among friends.",
+      "published_at": "2026-12-18T21:26:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "3d4c067383",
+      "category": "Community"
+    },
+    {
+      "title": "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
+      "link": "https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society",
+      "summary": "Gibson arrived at a shelter in Los Angeles with just three months left to live. After defying the odds, he’s still looking for a forever family.",
+      "published_at": "2026-12-18T20:51:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "a8bf940ecc",
+      "category": "Animals"
+    },
+    {
+      "title": "Podcast Transcript December 18th, 2026— Free birth care, safer social feeds and fewer oil imports: our last roundup of 2026",
+      "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
+      "summary": "Episode Description: For the first time, electric cars outsold gas-only cars across the EU over a full year, and between March and August they saved Europe $3.1 billion in oil imports. Not a bad result for a year of fuel",
+      "published_at": "2026-12-18T16:30:35Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "acd778eb9e",
+      "category": "Good News"
+    },
+    {
+      "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+      "link": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+      "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The find",
+      "published_at": "2026-12-18T16:30:28Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "af3c51d9a9",
+      "category": "Science"
+    },
+    {
+      "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+      "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+      "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river. Calling it the",
+      "published_at": "2026-12-18T14:00:32Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "9e9ebdc983",
+      "category": "Good News"
+    },
+    {
+      "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+      "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+      "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season. For about 7 years, Ticked Off Mosquito pest control has closed down betwe",
+      "published_at": "2026-12-18T12:30:50Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "da589dd144",
+      "category": "Good News"
+    },
+    {
+      "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+      "link": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+      "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, w",
+      "published_at": "2026-12-18T11:30:12Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "aaca259a6d",
+      "category": "Good News"
+    },
+    {
+      "title": "The Traveling Museum of Palestinian Nature",
+      "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+      "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching al",
+      "published_at": "2026-12-18T08:00:27Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "482becc90c",
+      "category": "Planet"
+    },
+    {
+      "title": "Good News in History, December 18",
+      "link": "https://www.goodnewsnetwork.org/events061218/",
+      "summary": "31 years ago today, the Chauvet-Pont-d’Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in",
+      "published_at": "2026-12-18T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "e5079ae9f2",
+      "category": "Good News"
+    },
+    {
+      "title": "UK students are pushing fossil fuel recruitment off campus",
+      "link": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Oil and gas companies have lost their booths at the careers fair at 19 of 147 UK universities. Over the past 12 months, more institutions have banned fossil fuel recruitment from camp",
+      "published_at": "2026-12-18T00:00:51Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "e1addd07dc",
+      "category": "Science"
+    },
+    {
+      "title": "One garment, one material: inside a design approach to recyclable clothing",
+      "link": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM In 2025, recycled textiles accounted for 0.76 percent of global fiber production, according to Textile Exchange’s Materials Market Report 2026. Over the same year, total fiber product",
+      "published_at": "2026-12-18T00:00:37Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "3a5ca251f0",
+      "category": "Good News"
+    },
+    {
+      "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
+      "link": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
+      "summary": "Volunteering rates are at a record high. Points of Light CEO Jennifer Sirangelo told Good Good Good that they want to double them.",
+      "published_at": "2026-12-17T20:28:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "43150b0038",
+      "category": "Science"
+    },
+    {
+      "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+      "link": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+      "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world’s largest wetland. 1,000 jaguars are estimated to live here,",
+      "published_at": "2026-12-17T19:30:42Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "5195ddfb47",
+      "category": "Animals"
+    },
+    {
+      "title": "The largest salmon restoration project in history provided a ‘step-by-step’ guide for the future of conservation",
+      "link": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
+      "summary": "Amy Bowers Cordalis of the Yurok Tribe told Good Good Good the story behind one of the most incredible restoration projects in American history.",
+      "published_at": "2026-12-17T18:07:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "9e1312f81e",
+      "category": "Planet"
+    },
+    {
+      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "link": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "summary": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her. For her 105th, they threw her a winter wonderland prom, complete with a tiara, a l",
+      "published_at": "2026-12-17T15:22:24Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "9151f84b51",
+      "category": "Community"
+    },
+    {
+      "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+      "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+      "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations",
+      "published_at": "2026-12-17T14:00:31Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "81f1b2628f",
+      "category": "Animals"
+    },
+    {
+      "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+      "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration. Known as the “Sistine Chapel of the Andes,” the",
+      "published_at": "2026-12-17T12:30:08Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "67601ad54f",
+      "category": "Good News"
+    },
+    {
+      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
+      "link": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
+      "summary": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms. Environmentalist Jon Ross and keyboardist Andy",
+      "published_at": "2026-12-17T08:00:32Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "6873597af9",
+      "category": "Planet"
+    },
+    {
+      "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
+      "link": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone, two countries a continent apart with very different health systems, have both driven maternal mor",
+      "published_at": "2026-12-17T00:00:34Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "d577c7533b",
+      "category": "Good News"
+    },
+    {
+      "title": "Fermented foods vs. probiotics: what your gut gets from each",
+      "link": "https://www.optimistdaily.com/2026/12/fermented-foods-vs-probiotics-what-your-gut-gets-from-each/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe you can relate: you’re standing in the grocery store, a jar of kimchi in one hand, wondering whether it’s doing anything for you, while a few aisles over there’s a whole wall of",
+      "published_at": "2026-12-17T00:00:24Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "db0c4d7c9c",
+      "category": "Good News"
+    },
+    {
+      "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
+      "link": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
+      "summary": "A baby kangaroo broke out of a horse stable in Quebec earlier this summer. Now he’s got a new lease on life.",
+      "published_at": "2026-12-16T18:48:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "d0e734173b",
+      "category": "Animals"
+    },
+    {
+      "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+      "link": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+      "summary": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just been led out of the tunnel mom",
+      "published_at": "2026-12-16T16:44:29Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a5456fee31",
+      "category": "Good News"
+    },
+    {
+      "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+      "link": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+      "summary": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding",
+      "published_at": "2026-12-16T16:05:41Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "da30b620bc",
+      "category": "Kindness"
+    },
+    {
+      "title": "What We’re Reading: Fog to the Rescue",
+      "link": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
+      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, pea",
+      "published_at": "2026-12-16T14:47:20Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "4cabaeac1b",
+      "category": "Good News"
+    },
+    {
+      "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+      "link": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+      "summary": "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago. Those guidelines recommended introducing common allergenic foods, such as peanut a",
+      "published_at": "2026-12-16T14:00:25Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "c3cd0a9081",
+      "category": "Good News"
+    },
+    {
+      "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other",
+      "link": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Why do we give gifts at all? Every December, millions of people spend hours agonizing over the perfect present, as though the object itself carried the whole message. Look outside our",
+      "published_at": "2026-12-16T00:00:55Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "dd71885d68",
+      "category": "Animals"
+    },
+    {
+      "title": "Europe’s drivers are going electric: EVs beat gas in 12 EU countries",
+      "link": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For most of the past century, a spike in oil prices was something every European driver felt at the pump and could do little about. That relationship is starting to loosen. In the 12",
+      "published_at": "2026-12-16T00:00:26Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "760dd00179",
+      "category": "Planet"
+    },
+    {
+      "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
+      "link": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
+      "summary": "Lily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.",
+      "published_at": "2026-12-15T20:42:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "2474572293",
+      "category": "Good News"
+    },
+    {
+      "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
+      "link": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
+      "summary": "Nivatha Balendra was only 17 in 2013, when a train carrying crude oil derailed in Lac-Mégantic, Quebec. Less than 160 miles from her home in Montreal, the crash killed 47 people and spilled millions of liters of oil into",
+      "published_at": "2026-12-15T08:00:47Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "5caa55f5f0",
+      "category": "Good News"
+    },
+    {
+      "title": "Gift shopping for a loved one with cancer this holiday season? Here’s what actually helps",
+      "link": "https://www.optimistdaily.com/2026/12/gift-shopping-for-a-loved-one-with-cancer-this-holiday-season-heres-what-actually-helps/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The holiday season tends to magnify the pressure to find the perfect gift, especially when the recipient is facing cancer. People often hope that a warm gesture will communicate affec",
+      "published_at": "2026-12-15T00:00:40Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "6673c78e40",
+      "category": "Health"
+    },
+    {
+      "title": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
+      "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
+      "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
+      "published_at": "2026-12-14T20:12:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "0074adf853",
+      "category": "Health"
+    },
+    {
+      "title": "Why Teachers Are Bringing Food Into Classrooms",
+      "link": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+      "summary": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time. Ordinarily, the Chicago teenager says, he’s not a mushroom fan. But cooked up in a vegetari",
+      "published_at": "2026-12-14T08:00:38Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "d474ffee61",
+      "category": "Community"
+    },
+    {
+      "title": "Synagogues go solar for Hanukkah — and more good news from this week: December 12, 2026",
+      "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026",
+      "summary": "Your weekly roundup of the best good news worth celebrating...",
+      "published_at": "2026-12-12T08:00:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "9e0e0ba103",
+      "category": "Planet"
+    },
+    {
+      "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+      "link": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+      "summary": "Someone left a pep talk. Someone else left a pizza order. Ben Howdle’s new app is full of surprises and kindness.",
+      "published_at": "2026-12-11T22:04:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "05718f9d0e",
+      "category": "Kindness"
+    },
+    {
+      "title": "How Himalayan Homes Stay Toasty Without Heaters",
+      "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+      "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce.",
+      "published_at": "2026-12-11T08:00:28Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "07ef0825c4",
+      "category": "Good News"
+    },
+    {
+      "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+      "link": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
+      "summary": "In the city of Marília, Brazil, tiny pup Pituco went on to inspire a comic book, a city park, and 15,000 bumper stickers.",
+      "published_at": "2026-12-10T22:13:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "962562b3d9",
+      "category": "Animals"
+    },
+    {
+      "title": "These children’s hospitals have something unexpected: Radio stations run by kids",
+      "link": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
+      "summary": "It’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.",
+      "published_at": "2026-12-10T17:57:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "994918e5fd",
+      "category": "Health"
+    },
+    {
+      "title": "Montana’s Speedy New Path to In-Demand Jobs",
+      "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+      "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying",
+      "published_at": "2026-12-10T15:53:44Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "11d6693b1a",
+      "category": "Good News"
+    },
+    {
+      "title": "Electric vehicles are now outselling gasoline cars in Europe",
+      "link": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+      "summary": "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.",
+      "published_at": "2026-12-10T15:29:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "0268426d8c",
+      "category": "Planet"
+    },
+    {
+      "title": "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in California",
+      "link": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song",
+      "summary": "Savage Lands’ latest song, “Blind Architects,” is now available to stream.",
+      "published_at": "2026-12-10T15:29:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "ae2147728c",
+      "category": "Animals"
+    },
+    {
+      "title": "Riding the Blue Wave to Push Progressive Demands Forward",
+      "link": "https://www.yesmagazine.org/issues/2026/12/09/riding-the-blue-wave-to-push-progressive-demands-forward",
+      "summary": "Advocates for reforms like paid leave are taking advantage of the midterm results to push their demands forward.",
+      "published_at": "2026-12-09T20:53:42Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "4c1b78e4c0",
+      "category": "Good News"
+    },
+    {
+      "title": "What We’re Reading: Can We End Factory Farming?",
+      "link": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Free range If most Americans",
+      "published_at": "2026-12-09T14:50:35Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "13f2ecc27c",
+      "category": "Good News"
+    },
+    {
+      "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+      "link": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+      "summary": "Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.",
+      "published_at": "2026-12-07T20:05:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "86a215ea36",
+      "category": "Animals"
+    },
+    {
+      "title": "A record number of Latinas will serve in Congress",
+      "link": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
+      "summary": "A record-breaking number of Latinas ran for Congress and a record-breaking number won seats in the U.S.",
+      "published_at": "2026-12-07T15:55:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "e385341415",
+      "category": "Good News"
+    },
+    {
+      "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+      "link": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+      "summary": "In 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.",
+      "published_at": "2026-12-07T15:38:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "2998832b3d",
+      "category": "Animals"
+    },
+    {
+      "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
+      "link": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+      "summary": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue. The 20-year-old aspiring economist wanted to read the great works of Adam Smith,",
+      "published_at": "2026-12-07T08:00:40Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "c8d750af14",
+      "category": "Good News"
+    },
+    {
+      "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
+      "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+      "summary": "Your weekly roundup of the best good news worth celebrating...",
+      "published_at": "2026-12-05T13:00:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "9db8bebc25",
+      "category": "Animals"
+    },
+    {
+      "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+      "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+      "summary": "To date, the nonprofit has generated 7.6 million kilowatt-hours of clean energy.",
+      "published_at": "2026-12-04T21:07:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "388275346d",
+      "category": "Planet"
+    },
+    {
+      "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
+      "link": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
+      "summary": "On November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.",
+      "published_at": "2026-12-03T21:02:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "d7ca13c032",
+      "category": "Health"
+    },
+    {
+      "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
+      "link": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
+      "summary": "Black-footed ferrets are key indicators of grassland health — but the species’ recovery has been hard-fought.",
+      "published_at": "2026-12-03T15:06:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "5283c2b8e9",
+      "category": "Animals"
+    },
+    {
+      "title": "Two YouTubers pulled off one of the ‘largest philanthropy projects in history’",
+      "link": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
+      "summary": "The philanthropic challenge, #TeamWater, marked the third large-scale collaboration between Jimmy Donaldson, aka MrBeast, and Mark Rober.",
+      "published_at": "2026-12-01T21:45:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "a46cc13e04",
+      "category": "Good News"
+    },
+    {
+      "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
+      "link": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
+      "summary": "The First Nation of Na-Cho Nyäk Dun teamed up with Carleton University in Ottawa, Canada to preserve the teachings of elders for generations to come.",
+      "published_at": "2026-12-01T16:04:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "1ea9c2d116",
+      "category": "Good News"
+    },
+    {
+      "title": "Mexico passes animal welfare law recognizing animals as sentient: ‘This is a historic turning point’",
+      "link": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
+      "summary": "Mexico’s parliament just unanimously passed its first comprehensive federal animal protection statute, and it has big impacts for animals in homes, farms, labs, and more.",
+      "published_at": "2026-11-30T22:20:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "63d4d3cdec",
+      "category": "Animals"
+    },
+    {
+      "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
+      "link": "https://www.yesmagazine.org/economic-power/2026/11/17/with-dems-on-the-rise-organizers-ramp-up-push-for-paid-family-and-medical-leave",
+      "summary": "The United States is one of the only nations in the world without a federally guaranteed paid family and medical leave policy. As U.S. workers continue to be caught between",
+      "published_at": "2026-11-17T23:31:47Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "196c4c81b4",
+      "category": "Community"
+    },
+    {
+      "title": "Native Youth Programs Are Building a Different Model of Mental Health Care",
+      "link": "https://www.yesmagazine.org/health-happiness/2026/11/17/native-youth-programs-are-building-a-different-model-of-mental-health-care",
+      "summary": "These models are employing youth and grounding well-being in culture, relationships, and community.",
+      "published_at": "2026-11-17T23:12:45Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "3f00c1b972",
+      "category": "Health"
+    },
+    {
+      "title": "Democrats Defeated the GOP. It’s Up to the People to Defeat Big Tech.",
+      "link": "https://www.yesmagazine.org/issues/2026/11/12/democrats-defeated-the-gop-its-up-to-the-people-to-defeat-big-tech",
+      "summary": "AI has become a mobilizing force for voters, bridging partisan divides in states across the U.S.",
+      "published_at": "2026-11-12T19:09:06Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "1f13af55e8",
+      "category": "Good News"
+    },
+    {
+      "title": "Progressives in Congress Can Now Sway Funding, Investigations, Health Policy",
+      "link": "https://www.yesmagazine.org/political-power/2026/11/08/progressives-in-congress-can-now-sway-funding-investigations-health-policy",
+      "summary": "Progressives may soon have the best opportunity in decades to influence the direction of the Democratic Party.",
+      "published_at": "2026-11-08T15:00:00Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "e31a568cd3",
+      "category": "Health"
+    },
+    {
+      "title": "The Fight Against Big Tech’s AI Takeover Must Continue Past the Midterms",
+      "link": "https://www.yesmagazine.org/opinion/2026/11/07/the-fight-against-big-techs-ai-takeover-must-continue-past-the-midterms",
+      "summary": "The midterms are just the start. Labor struggles and grassroots coalitions show a path forward for anti-AI organizers.",
+      "published_at": "2026-11-08T01:52:40Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "8fa2cd249d",
+      "category": "Good News"
+    },
+    {
+      "title": "Tenants Unions Anticipate Housing Policy Gains After Progressives Win in Rhode Island",
+      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/tenants-unions-anticipate-housing-policy-gains-after-progressives-win-in-rhode-island",
+      "summary": "Reclaim Rhode Island demonstrates the power of tenant organizing to effect change in local politics.",
+      "published_at": "2026-10-23T14:23:26Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "8ef40a132d",
+      "category": "Community"
+    },
+    {
+      "title": "California Is Home to 200 Billionaires. Organizers Say It’s Time to Tax Them.",
+      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/california-is-home-to-200-billionaires-organizers-say-its-time-to-tax-them",
+      "summary": "If passed, California’s Proposition 40 would generate funding for health care, education, and food assistance programs.",
+      "published_at": "2026-10-23T14:16:18Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "9a0a56c7a2",
+      "category": "Good News"
+    },
+    {
+      "title": "New Mexico’s Challenges Hold Lessons for the Struggle for Universal Child Care",
+      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/new-mexicos-challenges-hold-lessons-for-the-struggle-for-universal-child-care",
+      "summary": "New Mexico is finding out that successfully providing universal child care requires giving teachers a living wage.",
+      "published_at": "2026-10-23T14:15:18Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "dda4f1a65a",
+      "category": "Community"
+    },
+    {
+      "title": "Massive Public Transit Win in Chicago Shows the Power of Grassroots Coalitions",
+      "link": "https://www.yesmagazine.org/opinion/2026/10/23/massive-public-transit-win-in-chicago-shows-the-power-of-grassroots-coalitions",
+      "summary": "The upcoming overhaul of the Chicago region’s transit system shows how potent organizing around public services can be.",
+      "published_at": "2026-10-23T14:14:33Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "a864a9f277",
+      "category": "Good News"
+    }
+  ]
+}

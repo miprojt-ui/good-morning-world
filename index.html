@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good Morning, World — only good things</title>
+  <meta name="description" content="A morning feed of real, sourced good news. Refreshed all day. No account, no doom — just proof that good things happen.">
+  <meta property="og:title" content="Good Morning, World — only good things">
+  <meta property="og:description" content="A morning feed of real, sourced good news. Refreshed all day. No account, no doom.">
+  <meta property="og:image" content="https://miprojt-ui.github.io/good-morning-world/assets/og.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://miprojt-ui.github.io/good-morning-world/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Good Morning, World — only good things">
+  <meta name="twitter:description" content="Real, sourced good news refreshed all day. No account, no doom.">
+  <meta name="twitter:image" content="https://miprojt-ui.github.io/good-morning-world/assets/og.png">
+  <meta name="theme-color" content="#f8f3e8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f8f3e8'/%3E%3Ccircle cx='32' cy='27' r='15' fill='%23eeb74c'/%3E%3Cpath d='M2 54c10-12 24-16 36-12 10 3 18 2 24-3v16H2z' fill='%23173b2d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#feed">Skip to stories</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Good Morning, World home">
+        <span class="brand-sun" aria-hidden="true"></span>
+        <span class="brand-text">Good morning, <em>world.</em></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#today">Today</a>
+        <a href="#feed">All stories</a>
+        <button type="button" class="nav-btn" id="nav-saved">Saved <span class="nav-count" id="saved-count">0</span></button>
+        <a href="#how">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="today">
+      <div class="hero-sun" aria-hidden="true"></div>
+      <div class="hero-hills" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow"><span class="dot"></span><span id="today-label">Today</span> · only good things</p>
+        <h1>Good morning.<br><span class="hero-em">The world is still doing good.</span></h1>
+        <p class="hero-lede">A morning feed of real, sourced good news — kindness, science, recovering animals, clean energy and neighbors showing up. Refreshed all day, no account, no doom.</p>
+        <div class="hero-meta" aria-live="polite">
+          <span class="meta-pill" id="meta-count">Loading stories…</span>
+          <span class="meta-pill" id="meta-sources">5 independent publishers</span>
+          <span class="meta-pill" id="meta-updated">Checking freshness…</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pick-section" aria-labelledby="pick-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">TODAY'S GOOD THING</p>
+            <h2 id="pick-heading">Start here.</h2>
+          </div>
+          <p class="section-note">One story picked for your morning. Every card links straight to the original publisher — no rewritten headlines, no invented positivity.</p>
+        </div>
+        <div id="today-pick" class="pick-card" aria-live="polite">
+          <div class="skeleton"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feed-section" id="feed" aria-labelledby="feed-heading">
+      <div class="wrap">
+        <div class="section-head feed-head">
+          <div>
+            <p class="kicker">THE GOOD FEED</p>
+            <h2 id="feed-heading">More good things.</h2>
+          </div>
+          <div class="feed-tools">
+            <label class="search-label" for="search">Search stories, sources, topics</label>
+            <div class="search-wrap">
+              <input id="search" type="search" placeholder="Try: dogs, solar, kindness…" autocomplete="off">
+              <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+            </div>
+          </div>
+        </div>
+        <div class="filter-bar" aria-label="Filter stories">
+          <div class="chips" id="category-chips" role="group" aria-label="Categories"></div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+        </div>
+        <div class="live-line" id="live-line" aria-live="polite"></div>
+        <div class="feed-grid" id="feed-grid" aria-live="polite">
+          <div class="skeleton card-skeleton"></div>
+          <div class="skeleton card-skeleton"></div>
+          <div class="skeleton card-skeleton"></div>
+        </div>
+        <p class="empty" id="empty" hidden>No stories match that filter yet. Try “All” or clear your search.</p>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how" aria-labelledby="how-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">HOW IT WORKS</p>
+            <h2 id="how-heading">Good news, with receipts.</h2>
+          </div>
+        </div>
+        <div class="how-grid">
+          <article class="how-card">
+            <span class="how-num">01</span>
+            <h3>Real sources only</h3>
+            <p>Every story comes from the public RSS feeds of established positive-news publishers: Good News Network, Reasons to be Cheerful, The Optimist Daily, YES! Magazine and Good Good Good. Each card keeps the publisher’s own headline and links to the original article.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-num">02</span>
+            <h3>A filter, not a rewrite</h3>
+            <p>Before a story enters the feed, a plain-language filter holds back headlines built on tragedy, outrage or doom vocabulary. Duplicates across publishers are merged by title and link. We show how many headlines were held back — and we never invent or AI-summarize stories.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-num">03</span>
+            <h3>Always fresh</h3>
+            <p>A scheduled GitHub Action rebuilds the snapshot every 20 minutes. When you open the page, your browser also asks the same feeds for newer stories so the feed keeps evolving even between scheduled runs. No account, no tracking, no server to maintain.</p>
+          </article>
+        </div>
+        <div class="how-note" id="how-note">
+          <div>
+            <strong>Snapshot:</strong> <span id="snapshot-info">loading…</span>
+            <br><span class="muted" id="rejected-info"></span>
+          </div>
+          <div class="how-actions">
+            <a class="btn ghost" href="https://github.com/miprojt-ui/good-morning-world" target="_blank" rel="noopener">Source on GitHub</a>
+            <a class="btn" id="submit-lead" href="https://github.com/miprojt-ui/good-morning-world/issues/new?title=Good%20thing%20lead&body=What%20good%20thing%20happened%3F%0A%0ALink%20to%20the%20original%20source%3A%0A" target="_blank" rel="noopener">Submit a good thing</a>
+          </div>
+        </div>
+        <p class="how-foot">Built for <a href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener">Poidh bounty #1627</a> · open source (MIT) · no account required to read.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand footer-brand" href="#top"><span class="brand-sun" aria-hidden="true"></span><span class="brand-text">Good morning, <em>world.</em></span></a>
+        <p class="footer-note">Only good things. Every story credited and linked to its publisher.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener">Poidh bounty #1627</a>
+        <a href="https://github.com/miprojt-ui/good-morning-world" target="_blank" rel="noopener">GitHub</a>
+        <a href="#how">How it works</a>
+        <span>No tracking · No accounts</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Story dialog -->
+  <div class="modal" id="story-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="story-dialog" role="dialog" aria-modal="true" aria-labelledby="story-title">
+      <button class="modal-close" type="button" aria-label="Close story" data-close-modal>×</button>
+      <p class="kicker" id="story-kicker">GOOD THING</p>
+      <h2 id="story-title">Story title</h2>
+      <p class="story-meta" id="story-meta"></p>
+      <p class="story-summary" id="story-summary"></p>
+      <p class="story-source" id="story-source"></p>
+      <div class="story-actions">
+        <a class="btn" id="story-original" href="#" target="_blank" rel="noopener">Read the original ↗</a>
+        <button class="btn ghost" type="button" id="story-save">Save</button>
+        <button class="btn ghost" type="button" id="story-share">Share</button>
+      </div>
+      <p class="story-foot">Headlines and source links belong to the original publishers. Good Morning, World only points to them.</p>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
