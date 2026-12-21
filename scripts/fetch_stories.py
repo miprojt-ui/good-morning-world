@@ -216,8 +216,9 @@ def main(offline_path: str | None = None):
     clean.sort(key=lambda s: s.get("published_at") or "", reverse=True)
     # Keep a generous recent window; don't drop everything if a feed has an older item.
     clean = clean[:80]
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     payload = {
-        "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "generated_at": now_iso,
         "sources": source_info,
         "total_fetched": len(all_stories),
         "rejected_titles": rejected,
@@ -225,6 +226,18 @@ def main(offline_path: str | None = None):
         "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
         "stories": clean,
     }
+    # If nothing changed, keep the previous generated_at so scheduled runs don't
+    # create empty "freshness only" commits. A new story or source status change
+    # refreshes the timestamp.
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8"))
+            a = {k: v for k, v in payload.items() if k != "generated_at"}
+            b = {k: v for k, v in old.items() if k != "generated_at"}
+            if a == b and old.get("generated_at"):
+                payload["generated_at"] = old["generated_at"]
+        except Exception:
+            pass
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"out": str(OUT), "generated_at": payload["generated_at"], "sources_ok": sum(1 for s in source_info if s.get("ok")), "total_fetched": payload["total_fetched"], "rejected_titles": rejected, "story_count": len(clean), "sample": clean[0]["title"] if clean else None}, ensure_ascii=False))
