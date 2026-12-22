@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:38:21.911749Z",
+  "generated_at": "2026-12-22T14:18:22.146845Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -48,6 +48,16 @@
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
     {
+      "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+      "link": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+      "summary": "A 6-year-old boy who spent a freezing night alone in the rugged Arizona mountains was found alive and smiling by rescuers, after more than 50 people joined an extensive search Genghis Ahmed had become separated from his",
+      "published_at": "2026-12-22T14:00:55Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "7a731d3d18",
+      "category": "Good News"
+    },
+    {
       "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
       "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
       "summary": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband",
@@ -90,7 +100,7 @@
     {
       "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
       "link": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Image alt text: A clear sheet of seaweed plastic food packaging held up to the light in a laboratory in Halifax, Nova Scotia A food wrapper made from seaweed, which breaks down in a b",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of",
       "published_at": "2026-12-22T00:00:31Z",
       "source": "The Optimist Daily",
       "source_homepage": "https://www.optimistdaily.com/",
@@ -436,16 +446,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "81f1b2628f",
       "category": "Animals"
-    },
-    {
-      "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
-      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
-      "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration. Known as the “Sistine Chapel of the Andes,” the",
-      "published_at": "2026-12-17T12:30:08Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "67601ad54f",
-      "category": "Good News"
     },
     {
       "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
