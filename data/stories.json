@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:18:22.194605Z",
+  "generated_at": "2026-12-22T08:18:22.595462Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Good News in History, December 22",
+      "link": "https://www.goodnewsnetwork.org/events061222/",
+      "summary": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian op",
+      "published_at": "2026-12-22T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "c407907cb3",
+      "category": "Good News"
+    },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
       "link": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
@@ -485,16 +495,6 @@
       "source": "Reasons to be Cheerful",
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "4cabaeac1b",
-      "category": "Good News"
-    },
-    {
-      "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
-      "link": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
-      "summary": "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago. Those guidelines recommended introducing common allergenic foods, such as peanut a",
-      "published_at": "2026-12-16T14:00:25Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "c3cd0a9081",
       "category": "Good News"
     },
     {
