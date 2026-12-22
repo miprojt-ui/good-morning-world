@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:18:22.595462Z",
+  "generated_at": "2026-12-22T12:18:21.855109Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "New York Becomes Second US City to Ban Surveillance Pricing",
+      "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+      "summary": "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as",
+      "published_at": "2026-12-22T12:00:45Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "2476b310fe",
+      "category": "Community"
+    },
     {
       "title": "Good News in History, December 22",
       "link": "https://www.goodnewsnetwork.org/events061222/",
@@ -476,16 +486,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "a5456fee31",
       "category": "Good News"
-    },
-    {
-      "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-      "link": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-      "summary": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding",
-      "published_at": "2026-12-16T16:05:41Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "da30b620bc",
-      "category": "Kindness"
     },
     {
       "title": "What We’re Reading: Fog to the Rescue",
