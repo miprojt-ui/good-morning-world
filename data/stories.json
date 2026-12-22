@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:18:22.146845Z",
+  "generated_at": "2026-12-22T16:38:22.091445Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+      "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+      "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cran",
+      "published_at": "2026-12-22T16:30:48Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d9040ec769",
+      "category": "Good News"
+    },
     {
       "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
       "link": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
@@ -436,16 +446,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "9151f84b51",
       "category": "Community"
-    },
-    {
-      "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
-      "link": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-      "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations",
-      "published_at": "2026-12-17T14:00:31Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "81f1b2628f",
-      "category": "Animals"
     },
     {
       "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
