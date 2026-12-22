@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:38:21.953590Z",
+  "generated_at": "2026-12-22T19:58:22.068405Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+      "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
+      "summary": "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.",
+      "published_at": "2026-12-22T19:46:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "1b5267c334",
+      "category": "Community"
+    },
     {
       "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
       "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
@@ -746,16 +756,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "1ea9c2d116",
       "category": "Good News"
-    },
-    {
-      "title": "Mexico passes animal welfare law recognizing animals as sentient: ‘This is a historic turning point’",
-      "link": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
-      "summary": "Mexico’s parliament just unanimously passed its first comprehensive federal animal protection statute, and it has big impacts for animals in homes, farms, labs, and more.",
-      "published_at": "2026-11-30T22:20:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "63d4d3cdec",
-      "category": "Animals"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
