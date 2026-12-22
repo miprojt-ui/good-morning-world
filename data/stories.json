@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:58:22.068405Z",
+  "generated_at": "2026-12-22T22:18:21.856957Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+      "link": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+      "summary": "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel. This Christmas, she’s doing something a little different.",
+      "published_at": "2026-12-22T21:59:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "053ae9367e",
+      "category": "Good News"
+    },
     {
       "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
       "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
@@ -745,16 +755,6 @@
       "source": "Good Good Good",
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "a46cc13e04",
-      "category": "Good News"
-    },
-    {
-      "title": "Indigenous elders are using lifelike holograms to preserve ancient stories and languages",
-      "link": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
-      "summary": "The First Nation of Na-Cho Nyäk Dun teamed up with Carleton University in Ottawa, Canada to preserve the teachings of elders for generations to come.",
-      "published_at": "2026-12-01T16:04:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "1ea9c2d116",
       "category": "Good News"
     },
     {
