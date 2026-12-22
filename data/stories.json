@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:56:58.001215Z",
+  "generated_at": "2026-12-22T02:18:22.194605Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
+      "link": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Sleep-deprived adults who napped or exercised after 30 hours awake scored about 22 percent higher on a memory test than those who rested without sleeping, according to a PNAS study of",
+      "published_at": "2026-12-22T00:00:33Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "5851ab1896",
+      "category": "Good News"
+    },
+    {
+      "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+      "link": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Image alt text: A clear sheet of seaweed plastic food packaging held up to the light in a laboratory in Halifax, Nova Scotia A food wrapper made from seaweed, which breaks down in a b",
+      "published_at": "2026-12-22T00:00:31Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "02522d6b4e",
+      "category": "Good News"
+    },
     {
       "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
       "link": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
@@ -488,16 +508,6 @@
       "category": "Animals"
     },
     {
-      "title": "Europe’s drivers are going electric: EVs beat gas in 12 EU countries",
-      "link": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For most of the past century, a spike in oil prices was something every European driver felt at the pump and could do little about. That relationship is starting to loosen. In the 12",
-      "published_at": "2026-12-16T00:00:26Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "760dd00179",
-      "category": "Planet"
-    },
-    {
       "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
       "link": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards",
       "summary": "Lily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.",
@@ -516,16 +526,6 @@
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "5caa55f5f0",
       "category": "Good News"
-    },
-    {
-      "title": "Gift shopping for a loved one with cancer this holiday season? Here’s what actually helps",
-      "link": "https://www.optimistdaily.com/2026/12/gift-shopping-for-a-loved-one-with-cancer-this-holiday-season-heres-what-actually-helps/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM The holiday season tends to magnify the pressure to find the perfect gift, especially when the recipient is facing cancer. People often hope that a warm gesture will communicate affec",
-      "published_at": "2026-12-15T00:00:40Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "6673c78e40",
-      "category": "Health"
     },
     {
       "title": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
