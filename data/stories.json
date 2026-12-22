@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:18:21.729765Z",
+  "generated_at": "2026-12-22T23:38:46.865260Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -13,9 +13,9 @@
       "name": "Reasons to be Cheerful",
       "homepage": "https://reasonstobecheerful.world/",
       "feed": "https://reasonstobecheerful.world/feed/",
-      "ok": true,
-      "count": 10,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "The read operation timed out"
     },
     {
       "name": "The Optimist Daily",
@@ -42,7 +42,7 @@
       "error": null
     }
   ],
-  "total_fetched": 95,
+  "total_fetched": 85,
   "rejected_titles": 1,
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
@@ -238,16 +238,6 @@
       "category": "Planet"
     },
     {
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made cross",
-      "published_at": "2026-12-21T08:00:20Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "0ef6a5dde3",
-      "category": "Good News"
-    },
-    {
       "title": "Good News in History, December 21",
       "link": "https://www.goodnewsnetwork.org/events061221/",
       "summary": "Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures kn",
@@ -428,16 +418,6 @@
       "category": "Good News"
     },
     {
-      "title": "The Traveling Museum of Palestinian Nature",
-      "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-      "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching al",
-      "published_at": "2026-12-18T08:00:27Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "482becc90c",
-      "category": "Planet"
-    },
-    {
       "title": "Good News in History, December 18",
       "link": "https://www.goodnewsnetwork.org/events061218/",
       "summary": "31 years ago today, the Chauvet-Pont-d’Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in",
@@ -498,16 +478,6 @@
       "category": "Planet"
     },
     {
-      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
-      "link": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-      "summary": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms. Environmentalist Jon Ross and keyboardist Andy",
-      "published_at": "2026-12-17T08:00:32Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "6873597af9",
-      "category": "Planet"
-    },
-    {
       "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
       "link": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone, two countries a continent apart with very different health systems, have both driven maternal mor",
@@ -538,16 +508,6 @@
       "category": "Animals"
     },
     {
-      "title": "What We’re Reading: Fog to the Rescue",
-      "link": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
-      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Foggy idea Like wetlands, pea",
-      "published_at": "2026-12-16T14:47:20Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "4cabaeac1b",
-      "category": "Good News"
-    },
-    {
       "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other",
       "link": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
       "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Why do we give gifts at all? Every December, millions of people spend hours agonizing over the perfect present, as though the object itself carried the whole message. Look outside our",
@@ -568,16 +528,6 @@
       "category": "Good News"
     },
     {
-      "title": "Today’s Cooking Oil Could Become Tomorrow’s Soap",
-      "link": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
-      "summary": "Nivatha Balendra was only 17 in 2013, when a train carrying crude oil derailed in Lac-Mégantic, Quebec. Less than 160 miles from her home in Montreal, the crash killed 47 people and spilled millions of liters of oil into",
-      "published_at": "2026-12-15T08:00:47Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "5caa55f5f0",
-      "category": "Good News"
-    },
-    {
       "title": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
       "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
       "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
@@ -586,16 +536,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "0074adf853",
       "category": "Health"
-    },
-    {
-      "title": "Why Teachers Are Bringing Food Into Classrooms",
-      "link": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
-      "summary": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time. Ordinarily, the Chicago teenager says, he’s not a mushroom fan. But cooked up in a vegetari",
-      "published_at": "2026-12-14T08:00:38Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "d474ffee61",
-      "category": "Community"
     },
     {
       "title": "Synagogues go solar for Hanukkah — and more good news from this week: December 12, 2026",
@@ -618,16 +558,6 @@
       "category": "Kindness"
     },
     {
-      "title": "How Himalayan Homes Stay Toasty Without Heaters",
-      "link": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-      "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce.",
-      "published_at": "2026-12-11T08:00:28Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "07ef0825c4",
-      "category": "Good News"
-    },
-    {
       "title": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
       "link": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
       "summary": "In the city of Marília, Brazil, tiny pup Pituco went on to inspire a comic book, a city park, and 15,000 bumper stickers.",
@@ -646,16 +576,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "994918e5fd",
       "category": "Health"
-    },
-    {
-      "title": "Montana’s Speedy New Path to In-Demand Jobs",
-      "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
-      "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying",
-      "published_at": "2026-12-10T15:53:44Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "11d6693b1a",
-      "category": "Good News"
     },
     {
       "title": "Electric vehicles are now outselling gasoline cars in Europe",
@@ -688,16 +608,6 @@
       "category": "Good News"
     },
     {
-      "title": "What We’re Reading: Can We End Factory Farming?",
-      "link": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
-      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Free range If most Americans",
-      "published_at": "2026-12-09T14:50:35Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "13f2ecc27c",
-      "category": "Good News"
-    },
-    {
       "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
       "link": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
       "summary": "Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.",
@@ -726,16 +636,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "2998832b3d",
       "category": "Animals"
-    },
-    {
-      "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
-      "link": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
-      "summary": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue. The 20-year-old aspiring economist wanted to read the great works of Adam Smith,",
-      "published_at": "2026-12-07T08:00:40Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "c8d750af14",
-      "category": "Good News"
     },
     {
       "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
@@ -846,6 +746,106 @@
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "8ef40a132d",
       "category": "Community"
+    },
+    {
+      "title": "California Is Home to 200 Billionaires. Organizers Say It’s Time to Tax Them.",
+      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/california-is-home-to-200-billionaires-organizers-say-its-time-to-tax-them",
+      "summary": "If passed, California’s Proposition 40 would generate funding for health care, education, and food assistance programs.",
+      "published_at": "2026-10-23T14:16:18Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "9a0a56c7a2",
+      "category": "Good News"
+    },
+    {
+      "title": "New Mexico’s Challenges Hold Lessons for the Struggle for Universal Child Care",
+      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/new-mexicos-challenges-hold-lessons-for-the-struggle-for-universal-child-care",
+      "summary": "New Mexico is finding out that successfully providing universal child care requires giving teachers a living wage.",
+      "published_at": "2026-10-23T14:15:18Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "dda4f1a65a",
+      "category": "Community"
+    },
+    {
+      "title": "Massive Public Transit Win in Chicago Shows the Power of Grassroots Coalitions",
+      "link": "https://www.yesmagazine.org/opinion/2026/10/23/massive-public-transit-win-in-chicago-shows-the-power-of-grassroots-coalitions",
+      "summary": "The upcoming overhaul of the Chicago region’s transit system shows how potent organizing around public services can be.",
+      "published_at": "2026-10-23T14:14:33Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "a864a9f277",
+      "category": "Good News"
+    },
+    {
+      "title": "Facing the Midterms With Courage",
+      "link": "https://www.yesmagazine.org/issues/2026/10/14/facing-the-midterms-with-courage",
+      "summary": "Even when discontent is near-universal and the desire for change is palpable, the way forward is not always clear.",
+      "published_at": "2026-10-14T20:01:40Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "edbe031ee7",
+      "category": "Good News"
+    },
+    {
+      "title": "Bringing Our Kids Back to Just Schools",
+      "link": "https://www.yesmagazine.org/issues/2026/09/09/bringing-our-kids-back-to-just-schools",
+      "summary": "We know the tools for building transformative schools, but they must be in the hands of those who will most benefit from such a transformation.",
+      "published_at": "2026-09-09T21:21:52Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "22922826e7",
+      "category": "Community"
+    },
+    {
+      "title": "There’s No Opting Out of These Crises – Liberation Is Collective",
+      "link": "https://www.yesmagazine.org/issues/2026/08/13/theres-no-opting-out-of-these-crises-liberation-is-collective",
+      "summary": "Communities have recognized a fundamental truth about challenging systems of power: You can't do it alone.",
+      "published_at": "2026-08-13T22:07:23Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "11179ff29f",
+      "category": "Good News"
+    },
+    {
+      "title": "Connecting Our Individual Actions With Systemic Change",
+      "link": "https://www.yesmagazine.org/issues/2026/07/17/connecting-our-individual-actions-with-systemic-change",
+      "summary": "Collective action is the product of individuals leading the way, showing what’s possible, and shifting our understanding of what ought to be accepted as normal.",
+      "published_at": "2026-07-17T21:04:17Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "bdebb88b1c",
+      "category": "Good News"
+    },
+    {
+      "title": "Resisting Extractivism and Creating a New Commons",
+      "link": "https://www.yesmagazine.org/issues/2026/06/10/resisting-extractivism-and-creating-a-new-commons",
+      "summary": "The ruling class is striving to take everything from us – including our future.",
+      "published_at": "2026-06-10T19:03:02Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "525c74b6c1",
+      "category": "Good News"
+    },
+    {
+      "title": "How Standing Rock Changed Us All",
+      "link": "https://www.yesmagazine.org/issues/2026/05/14/how-standing-rock-changed-us-all",
+      "summary": "Ten years ago this spring, an Indigenous-led movement against an oil pipeline transformed the consciousness of the country.",
+      "published_at": "2026-05-14T16:02:30Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "983cce4d19",
+      "category": "Good News"
+    },
+    {
+      "title": "Planting the Seeds for a Youth-Driven Antimilitarism Movement",
+      "link": "https://www.yesmagazine.org/issues/2026/04/15/planting-the-seeds-for-a-youth-driven-antimilitarism-movement",
+      "summary": "We need to build an antiwar movement more enduring, localized, and concrete to bring genocidal attacks to a halt.",
+      "published_at": "2026-04-15T22:00:26Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "c329907b15",
+      "category": "Good News"
     }
   ]
 }
