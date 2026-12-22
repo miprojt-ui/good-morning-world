@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:38:22.091445Z",
+  "generated_at": "2026-12-22T19:38:21.953590Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery rais",
+      "published_at": "2026-12-22T19:30:06Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "fd60b1a0e7",
+      "category": "Planet"
+    },
     {
       "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
       "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
@@ -436,16 +446,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "9e1312f81e",
       "category": "Planet"
-    },
-    {
-      "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-      "link": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
-      "summary": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her. For her 105th, they threw her a winter wonderland prom, complete with a tiara, a l",
-      "published_at": "2026-12-17T15:22:24Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "9151f84b51",
-      "category": "Community"
     },
     {
       "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
