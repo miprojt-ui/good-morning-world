@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:18:21.855109Z",
+  "generated_at": "2026-12-22T13:38:21.911749Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+      "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "summary": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband",
+      "published_at": "2026-12-22T13:30:33Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d99076d1fa",
+      "category": "Health"
+    },
     {
       "title": "New York Becomes Second US City to Ban Surveillance Pricing",
       "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
@@ -476,16 +486,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "d0e734173b",
       "category": "Animals"
-    },
-    {
-      "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-      "link": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-      "summary": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just been led out of the tunnel mom",
-      "published_at": "2026-12-16T16:44:29Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "a5456fee31",
-      "category": "Good News"
     },
     {
       "title": "What We’re Reading: Fog to the Rescue",
