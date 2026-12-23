@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:18:22.162192Z",
+  "generated_at": "2026-12-23T16:18:51.203954Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+      "link": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+      "summary": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. They offer inspirational messages as a contribution toward promoting universal values, good role models, and a better life. Ever",
+      "published_at": "2026-12-23T16:00:04Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "58e7142af5",
+      "category": "Good News"
+    },
     {
       "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
       "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
@@ -465,16 +475,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "9e9ebdc983",
-      "category": "Good News"
-    },
-    {
-      "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-      "link": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-      "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season. For about 7 years, Ticked Off Mosquito pest control has closed down betwe",
-      "published_at": "2026-12-18T12:30:50Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "da589dd144",
       "category": "Good News"
     },
     {
