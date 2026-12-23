@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:58:22.032742Z",
+  "generated_at": "2026-12-23T02:18:22.973663Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+      "link": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+      "summary": "Image alt text: A microscope image of spongy bone tissue, the kind of structure that thins as aging bones lose density After three months of injections, older male mice treated with an experimental compound for aging bon",
+      "published_at": "2026-12-23T00:00:49Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "325bed8240",
+      "category": "Health"
+    },
+    {
+      "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
+      "link": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
+      "summary": "Image alt text: A notebook with a blank page and a cup of tea on a windowsill, a quiet start to New Year’s resolutions focused on contentment Every January, it feels like every industry it geared toward pointing out what",
+      "published_at": "2026-12-23T00:00:04Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "0651cb3e66",
+      "category": "Good News"
+    },
     {
       "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
       "link": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
@@ -518,16 +538,6 @@
       "category": "Good News"
     },
     {
-      "title": "Fermented foods vs. probiotics: what your gut gets from each",
-      "link": "https://www.optimistdaily.com/2026/12/fermented-foods-vs-probiotics-what-your-gut-gets-from-each/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Maybe you can relate: you’re standing in the grocery store, a jar of kimchi in one hand, wondering whether it’s doing anything for you, while a few aisles over there’s a whole wall of",
-      "published_at": "2026-12-17T00:00:24Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "db0c4d7c9c",
-      "category": "Good News"
-    },
-    {
       "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
       "link": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre",
       "summary": "A baby kangaroo broke out of a horse stable in Quebec earlier this summer. Now he’s got a new lease on life.",
@@ -546,16 +556,6 @@
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "4cabaeac1b",
       "category": "Good News"
-    },
-    {
-      "title": "Spit balls, silk-wrapped bugs and other gifts animals give each other",
-      "link": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Why do we give gifts at all? Every December, millions of people spend hours agonizing over the perfect present, as though the object itself carried the whole message. Look outside our",
-      "published_at": "2026-12-16T00:00:55Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "dd71885d68",
-      "category": "Animals"
     },
     {
       "title": "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
