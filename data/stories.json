@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:38:21.934318Z",
+  "generated_at": "2026-12-23T14:18:22.162192Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -48,6 +48,16 @@
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
     {
+      "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+      "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle’s nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22",
+      "published_at": "2026-12-23T14:00:12Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "b552c0eb97",
+      "category": "Good News"
+    },
+    {
       "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
       "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
       "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when a",
@@ -80,7 +90,7 @@
     {
       "title": "Old mice regained youthful bone-building cells after three months of this treatment",
       "link": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
-      "summary": "Image alt text: A microscope image of spongy bone tissue, the kind of structure that thins as aging bones lose density After three months of injections, older male mice treated with an experimental compound for aging bon",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM After three months of injections, older male mice treated with an experimental compound for aging bones had more than 50 percent more spongy bone in their thigh bones than untreated m",
       "published_at": "2026-12-23T00:00:49Z",
       "source": "The Optimist Daily",
       "source_homepage": "https://www.optimistdaily.com/",
@@ -90,7 +100,7 @@
     {
       "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
       "link": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
-      "summary": "Image alt text: A notebook with a blank page and a cup of tea on a windowsill, a quiet start to New Year’s resolutions focused on contentment Every January, it feels like every industry it geared toward pointing out what",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Every January, it feels like every industry is geared toward pointing out what’s wrong with us. Lose the weight, clear the clutter, chase the promotion. New Year’s resolutions arrive",
       "published_at": "2026-12-23T00:00:04Z",
       "source": "The Optimist Daily",
       "source_homepage": "https://www.optimistdaily.com/",
@@ -465,16 +475,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "da589dd144",
-      "category": "Good News"
-    },
-    {
-      "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
-      "link": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-      "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world. Sixty-six years later, Virginia WSLS 10 Anchor John Carlin, w",
-      "published_at": "2026-12-18T11:30:12Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "aaca259a6d",
       "category": "Good News"
     },
     {
