@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:18:21.912501Z",
+  "generated_at": "2026-12-23T12:38:21.934318Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+      "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when a",
+      "published_at": "2026-12-23T12:30:38Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d215696b10",
+      "category": "Good News"
+    },
     {
       "title": "Reasons to be Cheerful’s 2026 Annual Report",
       "link": "https://reasonstobecheerful.world/2026-annual-report/",
@@ -476,16 +486,6 @@
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "482becc90c",
       "category": "Planet"
-    },
-    {
-      "title": "Good News in History, December 18",
-      "link": "https://www.goodnewsnetwork.org/events061218/",
-      "summary": "31 years ago today, the Chauvet-Pont-d’Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "e5079ae9f2",
-      "category": "Good News"
     },
     {
       "title": "UK students are pushing fossil fuel recruitment off campus",
