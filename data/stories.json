@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:18:51.203954Z",
+  "generated_at": "2026-12-23T16:38:47.085845Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+      "link": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+      "summary": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a murder he did not commit. Video of the Dec.",
+      "published_at": "2026-12-23T16:30:13Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3d5074d30c",
+      "category": "Good News"
+    },
     {
       "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
       "link": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
@@ -466,16 +476,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "af3c51d9a9",
       "category": "Science"
-    },
-    {
-      "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-      "link": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-      "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river. Calling it the",
-      "published_at": "2026-12-18T14:00:32Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "9e9ebdc983",
-      "category": "Good News"
     },
     {
       "title": "The Traveling Museum of Palestinian Nature",
