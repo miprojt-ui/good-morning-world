@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:18:22.973663Z",
+  "generated_at": "2026-12-23T08:18:21.912501Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Reasons to be Cheerful’s 2026 Annual Report",
+      "link": "https://reasonstobecheerful.world/2026-annual-report/",
+      "summary": "Readers! It’s our year-end membership drive. We need to raise $90,000 by December 31 to close our budget gap — and we’re over two-thirds of the way there. Will you help get across the finish line? Click here to become a",
+      "published_at": "2026-12-23T08:00:25Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "481dca0dbc",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, December 23",
+      "link": "https://www.goodnewsnetwork.org/events061223/",
+      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched o",
+      "published_at": "2026-12-23T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "9f7632a8fe",
+      "category": "Good News"
+    },
     {
       "title": "Old mice regained youthful bone-building cells after three months of this treatment",
       "link": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
@@ -498,16 +518,6 @@
       "category": "Science"
     },
     {
-      "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
-      "link": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-      "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world’s largest wetland. 1,000 jaguars are estimated to live here,",
-      "published_at": "2026-12-17T19:30:42Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "5195ddfb47",
-      "category": "Animals"
-    },
-    {
       "title": "The largest salmon restoration project in history provided a ‘step-by-step’ guide for the future of conservation",
       "link": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
       "summary": "Amy Bowers Cordalis of the Yurok Tribe told Good Good Good the story behind one of the most incredible restoration projects in American history.",
@@ -726,16 +736,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "2998832b3d",
       "category": "Animals"
-    },
-    {
-      "title": "Uzbekistan Is Writing a New Chapter for Young Readers",
-      "link": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
-      "summary": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue. The 20-year-old aspiring economist wanted to read the great works of Adam Smith,",
-      "published_at": "2026-12-07T08:00:40Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "c8d750af14",
-      "category": "Good News"
     },
     {
       "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
