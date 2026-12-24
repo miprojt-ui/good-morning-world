@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:38:22.081009Z",
+  "generated_at": "2026-12-24T13:18:21.946560Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with th",
+      "published_at": "2026-12-24T13:00:09Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "2813dfe1af",
+      "category": "Good News"
+    },
     {
       "title": "Good News in History, December 24",
       "link": "https://www.goodnewsnetwork.org/events061224/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "7d90267170",
       "category": "Health"
-    },
-    {
-      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrolog",
-      "published_at": "2026-12-19T20:54:38Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "dfd247e824",
-      "category": "Good News"
     },
     {
       "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
