@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:18:21.983601Z",
+  "generated_at": "2026-12-24T08:38:22.081009Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Good News in History, December 24",
+      "link": "https://www.goodnewsnetwork.org/events061224/",
+      "summary": "58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so. While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and",
+      "published_at": "2026-12-24T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "94652dadab",
+      "category": "Good News"
+    },
     {
       "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
       "link": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
@@ -465,16 +475,6 @@
       "source": "Good Good Good",
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "60193d089c",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 19",
-      "link": "https://www.goodnewsnetwork.org/events061219/",
-      "summary": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew that the Colonists weren’t going",
-      "published_at": "2026-12-19T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "a840edd60c",
       "category": "Good News"
     },
     {
