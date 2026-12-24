@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:38:22.666196Z",
+  "generated_at": "2026-12-24T20:18:22.222586Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+      "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+      "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are “worth a detour,",
+      "published_at": "2026-12-24T20:00:59Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "cb07c26826",
+      "category": "Planet"
+    },
     {
       "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
       "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "d6842fb35d",
       "category": "Planet"
-    },
-    {
-      "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
-      "link": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
-      "summary": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes. Researchers at Harv",
-      "published_at": "2026-12-20T17:21:55Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "b08151d141",
-      "category": "Good News"
     },
     {
       "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
