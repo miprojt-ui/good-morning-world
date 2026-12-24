@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:18:21.946560Z",
+  "generated_at": "2026-12-24T15:18:22.239149Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering kids their own sweatsh",
+      "published_at": "2026-12-24T15:00:26Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "edeacf0957",
+      "category": "Community"
+    },
     {
       "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
       "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "c3c6801095",
       "category": "Good News"
-    },
-    {
-      "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
-      "link": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-      "summary": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says noise sensitivity can be an “earl",
-      "published_at": "2026-12-19T21:24:54Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "7d90267170",
-      "category": "Health"
     },
     {
       "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
