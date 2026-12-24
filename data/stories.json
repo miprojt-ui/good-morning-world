@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:18:22.239149Z",
+  "generated_at": "2026-12-24T16:38:22.666196Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian",
+      "published_at": "2026-12-24T16:30:59Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a3bdd0adef",
+      "category": "Planet"
+    },
     {
       "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
       "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
@@ -455,16 +465,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "b08151d141",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 20",
-      "link": "https://www.goodnewsnetwork.org/events061220/",
-      "summary": "23 years ago today, Gangs of New York premiered in theaters. Martin Scorsese’s colorful and gritty depiction of gangland violence among the poor immigrant residents of New York City’s Five Points received 10 Academy Awar",
-      "published_at": "2026-12-20T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "c3c6801095",
       "category": "Good News"
     },
     {
