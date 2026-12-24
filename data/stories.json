@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:58:48.020817Z",
+  "generated_at": "2026-12-24T02:18:21.983601Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
+      "link": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Thailand will now pay up to 75,000 baht (about $2,170) toward a household’s rooftop solar panels, a 50 percent jump from the original grant, and it has opened the rooftop solar subsid",
+      "published_at": "2026-12-24T00:00:05Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "4149bedbf9",
+      "category": "Planet"
+    },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
       "link": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland",
@@ -136,6 +146,16 @@
       "source_homepage": "https://www.optimistdaily.com/",
       "id": "325bed8240",
       "category": "Health"
+    },
+    {
+      "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+      "link": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
+      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an imp",
+      "published_at": "2026-12-23T00:00:20Z",
+      "source": "The Optimist Daily",
+      "source_homepage": "https://www.optimistdaily.com/",
+      "id": "06cf73abfb",
+      "category": "Good News"
     },
     {
       "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
@@ -508,16 +528,6 @@
       "category": "Science"
     },
     {
-      "title": "One garment, one material: inside a design approach to recyclable clothing",
-      "link": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM In 2025, recycled textiles accounted for 0.76 percent of global fiber production, according to Textile Exchange’s Materials Market Report 2026. Over the same year, total fiber product",
-      "published_at": "2026-12-18T00:00:37Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "3a5ca251f0",
-      "category": "Good News"
-    },
-    {
       "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
       "link": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
       "summary": "Volunteering rates are at a record high. Points of Light CEO Jennifer Sirangelo told Good Good Good that they want to double them.",
@@ -546,16 +556,6 @@
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "6873597af9",
       "category": "Planet"
-    },
-    {
-      "title": "Lebanon and Sierra Leone show how free care cuts maternal mortality",
-      "link": "https://www.optimistdaily.com/2026/12/lebanon-and-sierra-leone-show-how-free-care-cuts-maternal-mortality/",
-      "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone, two countries a continent apart with very different health systems, have both driven maternal mor",
-      "published_at": "2026-12-17T00:00:34Z",
-      "source": "The Optimist Daily",
-      "source_homepage": "https://www.optimistdaily.com/",
-      "id": "d577c7533b",
-      "category": "Good News"
     },
     {
       "title": "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
