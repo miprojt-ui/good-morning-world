@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:18:22.004483Z",
+  "generated_at": "2026-12-25T14:18:22.140132Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+      "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 wint",
+      "published_at": "2026-12-25T14:00:48Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "9e371091d5",
+      "category": "Good News"
+    },
     {
       "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
       "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
@@ -435,16 +445,6 @@
       "source": "Reasons to be Cheerful",
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "0ef6a5dde3",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 21",
-      "link": "https://www.goodnewsnetwork.org/events061221/",
-      "summary": "Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures kn",
-      "published_at": "2026-12-21T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "88ba35012c",
       "category": "Good News"
     },
     {
