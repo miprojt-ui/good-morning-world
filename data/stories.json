@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:38:22.476090Z",
+  "generated_at": "2026-12-25T19:18:22.000283Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+      "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End hel",
+      "published_at": "2026-12-25T19:00:31Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3d6745fc39",
+      "category": "Community"
+    },
     {
       "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
       "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
@@ -426,16 +436,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "b8e5dbd594",
       "category": "Kindness"
-    },
-    {
-      "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
-      "link": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-      "summary": "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district. Seven new designs joined five installations introduced last year, continuing a proj",
-      "published_at": "2026-12-21T14:00:49Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "633dd9b570",
-      "category": "Good News"
     },
     {
       "title": "How Bogotá Took Back Its Streets With Paint and Plants",
