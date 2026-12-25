@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:18:22.120090Z",
+  "generated_at": "2026-12-25T13:18:22.004483Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+      "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+      "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who has not been able to w",
+      "published_at": "2026-12-25T13:00:43Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d458706caa",
+      "category": "Kindness"
+    },
     {
       "title": "Good News in History, December 25",
       "link": "https://www.goodnewsnetwork.org/events061225/",
@@ -455,16 +465,6 @@
       "source": "The Optimist Daily",
       "source_homepage": "https://www.optimistdaily.com/",
       "id": "98948552a5",
-      "category": "Good News"
-    },
-    {
-      "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
-      "link": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
-      "summary": "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible w",
-      "published_at": "2026-12-20T22:08:26Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "2ab74676f8",
       "category": "Good News"
     },
     {
