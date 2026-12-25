@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:18:22.222586Z",
+  "generated_at": "2026-12-25T10:18:22.120090Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Good News in History, December 25",
+      "link": "https://www.goodnewsnetwork.org/events061225/",
+      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. The post Good News in History, December 25 appeared first on Good News Network .",
+      "published_at": "2026-12-25T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "439b165d0a",
+      "category": "Good News"
+    },
     {
       "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
       "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "2ab74676f8",
       "category": "Good News"
-    },
-    {
-      "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
-      "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-      "summary": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season. The seasonal showcase released Wednesday features four star-forming regions of the unive",
-      "published_at": "2026-12-20T19:26:50Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "d6842fb35d",
-      "category": "Planet"
     },
     {
       "title": "Safe water saved 3.8 million lives — and more good news from this week: December 19, 2026",
