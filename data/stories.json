@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:58:21.949239Z",
+  "generated_at": "2026-12-26T16:38:22.625543Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+      "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+      "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-ye",
+      "published_at": "2026-12-26T16:18:55Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3b5d6e4d21",
+      "category": "Good News"
+    },
     {
       "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
       "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
@@ -436,16 +446,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "a173b3fa81",
       "category": "Kindness"
-    },
-    {
-      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-      "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-      "summary": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventiona",
-      "published_at": "2026-12-21T19:30:28Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "02b545f26d",
-      "category": "Planet"
     },
     {
       "title": "How Bogotá Took Back Its Streets With Paint and Plants",
