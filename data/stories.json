@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:38:22.625543Z",
+  "generated_at": "2026-12-26T20:18:22.025940Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+      "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+      "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has",
+      "published_at": "2026-12-26T20:10:48Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "29ee222b8b",
+      "category": "Community"
+    },
     {
       "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
       "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
@@ -406,16 +416,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "2476b310fe",
       "category": "Community"
-    },
-    {
-      "title": "Good News in History, December 22",
-      "link": "https://www.goodnewsnetwork.org/events061222/",
-      "summary": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian op",
-      "published_at": "2026-12-22T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "c407907cb3",
-      "category": "Good News"
     },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
