@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:18:21.967172Z",
+  "generated_at": "2026-12-26T14:58:21.949239Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+      "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+      "summary": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in ca",
+      "published_at": "2026-12-26T14:51:38Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "14bf734d6c",
+      "category": "Science"
+    },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
@@ -436,16 +446,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "02b545f26d",
       "category": "Planet"
-    },
-    {
-      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-      "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-      "summary": "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with thei",
-      "published_at": "2026-12-21T16:40:35Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "685d37bd07",
-      "category": "Good News"
     },
     {
       "title": "How Bogotá Took Back Its Streets With Paint and Plants",
