@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:18:22.171358Z",
+  "generated_at": "2026-12-26T13:18:21.967172Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
+      "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
+      "summary": "Your weekly roundup of the best good news worth celebrating...",
+      "published_at": "2026-12-26T13:00:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "036254a432",
+      "category": "Good News"
+    },
     {
       "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
       "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
@@ -776,16 +786,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "d7ca13c032",
       "category": "Health"
-    },
-    {
-      "title": "A 180-mile power line was set to undo 20 years of progress for an endangered species. Kansans pushed back — and won",
-      "link": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
-      "summary": "Black-footed ferrets are key indicators of grassland health — but the species’ recovery has been hard-fought.",
-      "published_at": "2026-12-03T15:06:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "5283c2b8e9",
-      "category": "Animals"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
