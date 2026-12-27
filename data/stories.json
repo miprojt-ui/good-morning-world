@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:38:22.503795Z",
+  "generated_at": "2026-12-27T23:18:22.288228Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Real-life Scenes of Love Actually, as Families Reunite in Airport–Home for Christmas",
+      "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing sce",
+      "published_at": "2026-12-27T23:04:42Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a071a67942",
+      "category": "Community"
+    },
     {
       "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
       "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
@@ -376,16 +386,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "1b5267c334",
       "category": "Community"
-    },
-    {
-      "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
-      "link": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
-      "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery rais",
-      "published_at": "2026-12-22T19:30:06Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "fd60b1a0e7",
-      "category": "Planet"
     },
     {
       "title": "If Democrats Want to Deliver “Affordability,” They Must Cancel Household Debt",
