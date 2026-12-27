@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:58:21.993227Z",
+  "generated_at": "2026-12-27T19:38:22.503795Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized sw",
+      "published_at": "2026-12-27T19:28:23Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "34e127c7b4",
+      "category": "Good News"
+    },
     {
       "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
       "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
@@ -406,16 +416,6 @@
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "52d7c736d5",
       "category": "Community"
-    },
-    {
-      "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-      "link": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-      "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cran",
-      "published_at": "2026-12-22T16:30:48Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "d9040ec769",
-      "category": "Good News"
     },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
