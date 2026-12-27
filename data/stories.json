@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:18:22.025940Z",
+  "generated_at": "2026-12-27T11:18:22.103688Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Good News in History, December 27",
+      "link": "https://www.goodnewsnetwork.org/events061227/",
+      "summary": "46 years ago today—just three weeks before he was killed—John Lennon released his seventh, and final, studio album: Double Fantasy. It hit No.1 and stayed atop the US charts for 8 weeks, along with its hit song Just Like",
+      "published_at": "2026-12-27T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "1aac01e125",
+      "category": "Good News"
+    },
     {
       "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
       "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
@@ -406,16 +416,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "d99076d1fa",
       "category": "Health"
-    },
-    {
-      "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-      "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-      "summary": "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as",
-      "published_at": "2026-12-22T12:00:45Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "2476b310fe",
-      "category": "Community"
     },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
