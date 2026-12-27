@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:18:22.103688Z",
+  "generated_at": "2026-12-27T12:38:21.632916Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+      "link": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+      "summary": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”. “I can’t really explain it, but I said b",
+      "published_at": "2026-12-27T12:21:32Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "59fa3e060b",
+      "category": "Good News"
+    },
     {
       "title": "Good News in History, December 27",
       "link": "https://www.goodnewsnetwork.org/events061227/",
@@ -406,16 +416,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "7a731d3d18",
       "category": "Good News"
-    },
-    {
-      "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-      "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-      "summary": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband",
-      "published_at": "2026-12-22T13:30:33Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "d99076d1fa",
-      "category": "Health"
     },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
