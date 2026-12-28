@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:18:22.247767Z",
+  "generated_at": "2026-12-28T15:58:22.083467Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
+      "link": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
+      "summary": "From the planet to animals, and neighbors doing good — these were your favorite good news stories from 2026.",
+      "published_at": "2026-12-28T15:44:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "1664432ce6",
+      "category": "Good News"
+    },
     {
       "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
       "link": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
@@ -776,16 +786,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "388275346d",
       "category": "Planet"
-    },
-    {
-      "title": "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophy",
-      "link": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
-      "summary": "On November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.",
-      "published_at": "2026-12-03T21:02:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "d7ca13c032",
-      "category": "Health"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
