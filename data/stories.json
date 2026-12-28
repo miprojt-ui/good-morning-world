@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:58:22.205395Z",
+  "generated_at": "2026-12-28T12:38:21.959345Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+      "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital. Completed in 2016,",
+      "published_at": "2026-12-28T12:30:19Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "d759282bde",
+      "category": "Planet"
+    },
     {
       "title": "Good News in History, December 28",
       "link": "https://www.goodnewsnetwork.org/events061228/",
@@ -365,16 +375,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "b552c0eb97",
-      "category": "Good News"
-    },
-    {
-      "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-      "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-      "summary": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when a",
-      "published_at": "2026-12-23T12:30:38Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "d215696b10",
       "category": "Good News"
     },
     {
