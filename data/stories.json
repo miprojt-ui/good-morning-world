@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:58:22.083467Z",
+  "generated_at": "2026-12-28T16:38:22.129550Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+      "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+      "summary": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Ameri",
+      "published_at": "2026-12-28T16:30:32Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "ce090abb45",
+      "category": "Science"
+    },
     {
       "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
       "link": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
@@ -375,16 +385,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "3c6532c2ce",
-      "category": "Good News"
-    },
-    {
-      "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-      "link": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
-      "summary": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a murder he did not commit. Video of the Dec.",
-      "published_at": "2026-12-23T16:30:13Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "3d5074d30c",
       "category": "Good News"
     },
     {
