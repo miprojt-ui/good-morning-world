@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:38:22.327366Z",
+  "generated_at": "2026-12-28T08:18:22.026488Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -48,6 +48,16 @@
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
     {
+      "title": "Good News in History, December 28",
+      "link": "https://www.goodnewsnetwork.org/events061228/",
+      "summary": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for actin",
+      "published_at": "2026-12-28T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "2b7af66e8e",
+      "category": "Good News"
+    },
+    {
       "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
       "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
       "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing sce",
@@ -58,7 +68,7 @@
       "category": "Community"
     },
     {
-      "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
       "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
       "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized sw",
       "published_at": "2026-12-27T19:28:23Z",
@@ -325,16 +335,6 @@
       "source": "Reasons to be Cheerful",
       "source_homepage": "https://reasonstobecheerful.world/",
       "id": "481dca0dbc",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 23",
-      "link": "https://www.goodnewsnetwork.org/events061223/",
-      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched o",
-      "published_at": "2026-12-23T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "9f7632a8fe",
       "category": "Good News"
     },
     {
