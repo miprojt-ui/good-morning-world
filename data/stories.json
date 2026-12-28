@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:38:23.245659Z",
+  "generated_at": "2026-12-28T22:18:21.845504Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "A beloved Chinatown noodle house closed its doors ahead of its 100-year anniversary. It was revived as a mahjong club",
+      "link": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
+      "summary": "In San Luis Obispo’s Chinatown in California, Mee Heng Low was a beloved noodle house in the community for nearly a century.",
+      "published_at": "2026-12-28T22:03:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "c7c3407714",
+      "category": "Good News"
+    },
     {
       "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
       "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
@@ -776,16 +786,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "9db8bebc25",
       "category": "Animals"
-    },
-    {
-      "title": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-      "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-      "summary": "To date, the nonprofit has generated 7.6 million kilowatt-hours of clean energy.",
-      "published_at": "2026-12-04T21:07:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "388275346d",
-      "category": "Planet"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
