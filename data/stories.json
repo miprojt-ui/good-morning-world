@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:38:22.129550Z",
+  "generated_at": "2026-12-28T20:38:23.245659Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+      "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+      "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems",
+      "published_at": "2026-12-28T20:30:32Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "84d714975c",
+      "category": "Health"
+    },
     {
       "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
       "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
@@ -376,16 +386,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "a85e9be43a",
       "category": "Community"
-    },
-    {
-      "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-      "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-      "summary": "A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way. Known as the Trash Tra",
-      "published_at": "2026-12-23T19:30:49Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "3c6532c2ce",
-      "category": "Good News"
     },
     {
       "title": "Reasons to be Cheerful’s 2026 Annual Report",
