@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:58:22.069258Z",
+  "generated_at": "2026-12-29T13:58:22.110441Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+      "link": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+      "summary": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Enco",
+      "published_at": "2026-12-29T12:30:13Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "b3b4a5af0d",
+      "category": "Kindness"
+    },
     {
       "title": "Good News in History, December 29",
       "link": "https://www.goodnewsnetwork.org/events061229/",
@@ -416,16 +426,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "edeacf0957",
       "category": "Community"
-    },
-    {
-      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-      "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with th",
-      "published_at": "2026-12-24T13:00:09Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "2813dfe1af",
-      "category": "Good News"
     },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
