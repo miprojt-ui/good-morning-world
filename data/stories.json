@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:38:22.829721Z",
+  "generated_at": "2026-12-29T20:18:23.345218Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Long-Abandoned Mines May Finally Get Cleaned Up Under New EPA Program",
+      "link": "https://www.yesmagazine.org/environmental-justice/2026/12/29/long-abandoned-mines-may-finally-get-cleaned-up-under-new-epa-program",
+      "summary": "“Good Samaritan” permits issued under a 2024 law will ease liability laws that had discouraged remediation efforts.",
+      "published_at": "2026-12-29T19:45:28Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "ef98b9db45",
+      "category": "Good News"
+    },
     {
       "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
       "link": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
@@ -836,16 +846,6 @@
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "8fa2cd249d",
       "category": "Good News"
-    },
-    {
-      "title": "Tenants Unions Anticipate Housing Policy Gains After Progressives Win in Rhode Island",
-      "link": "https://www.yesmagazine.org/economic-power/2026/10/23/tenants-unions-anticipate-housing-policy-gains-after-progressives-win-in-rhode-island",
-      "summary": "Reclaim Rhode Island demonstrates the power of tenant organizing to effect change in local politics.",
-      "published_at": "2026-10-23T14:23:26Z",
-      "source": "YES! Magazine",
-      "source_homepage": "https://www.yesmagazine.org/",
-      "id": "8ef40a132d",
-      "category": "Community"
     }
   ]
 }
