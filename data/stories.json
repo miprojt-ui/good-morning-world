@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:18:21.780493Z",
+  "generated_at": "2026-12-29T19:38:22.829721Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+      "link": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+      "summary": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and a rather significan",
+      "published_at": "2026-12-29T19:32:17Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3cdce22f0c",
+      "category": "Good News"
+    },
     {
       "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
       "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
@@ -416,16 +426,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "d458706caa",
       "category": "Kindness"
-    },
-    {
-      "title": "Good News in History, December 25",
-      "link": "https://www.goodnewsnetwork.org/events061225/",
-      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. The post Good News in History, December 25 appeared first on Good News Network .",
-      "published_at": "2026-12-25T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "439b165d0a",
-      "category": "Good News"
     },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
