@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:18:23.345218Z",
+  "generated_at": "2026-12-29T20:38:22.142231Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Over 120K people have spread joy through the world’s largest happiness project",
+      "link": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+      "summary": "Since 2021, the Big JOY Project has encouraged people to find joy and happiness in their day through 7-minute spurts",
+      "published_at": "2026-12-29T20:21:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "629756fc97",
+      "category": "Good News"
+    },
     {
       "title": "Long-Abandoned Mines May Finally Get Cleaned Up Under New EPA Program",
       "link": "https://www.yesmagazine.org/environmental-justice/2026/12/29/long-abandoned-mines-may-finally-get-cleaned-up-under-new-epa-program",
@@ -785,16 +795,6 @@
       "source": "Good Good Good",
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "2998832b3d",
-      "category": "Animals"
-    },
-    {
-      "title": "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026",
-      "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
-      "summary": "Your weekly roundup of the best good news worth celebrating...",
-      "published_at": "2026-12-05T13:00:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "9db8bebc25",
       "category": "Animals"
     },
     {
