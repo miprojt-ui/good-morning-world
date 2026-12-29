@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:18:21.845504Z",
+  "generated_at": "2026-12-29T08:18:22.060079Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Good News in History, December 29",
+      "link": "https://www.goodnewsnetwork.org/events061229/",
+      "summary": "On this day 80 years ago, a decade and a half after the Irish War of Independence and its treaty-induced interim government, Ireland was born when it adopted its own Constitution. A document committed to democratic ideal",
+      "published_at": "2026-12-29T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3a99b8d458",
+      "category": "Good News"
+    },
     {
       "title": "A beloved Chinatown noodle house closed its doors ahead of its 100-year anniversary. It was revived as a mahjong club",
       "link": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
@@ -365,16 +375,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "2813dfe1af",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 24",
-      "link": "https://www.goodnewsnetwork.org/events061224/",
-      "summary": "58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so. While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and",
-      "published_at": "2026-12-24T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "94652dadab",
       "category": "Good News"
     },
     {
