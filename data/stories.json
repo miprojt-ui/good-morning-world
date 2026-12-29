@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:38:22.142231Z",
+  "generated_at": "2026-12-29T20:58:22.608892Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "The reality of living with OCD, and why we should talk about it more",
+      "link": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+      "summary": "Author Meghan Cook was diagnosed with Checking and Harm OCD at age 21 and has lived with the daily realities of the disorder for over a decade.",
+      "published_at": "2026-12-29T20:41:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "b2712e6787",
+      "category": "Good News"
+    },
     {
       "title": "Over 120K people have spread joy through the world’s largest happiness project",
       "link": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
@@ -786,16 +796,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "e385341415",
       "category": "Good News"
-    },
-    {
-      "title": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
-      "link": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
-      "summary": "In 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.",
-      "published_at": "2026-12-07T15:38:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "2998832b3d",
-      "category": "Animals"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
