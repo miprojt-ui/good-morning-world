@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:58:21.891885Z",
+  "generated_at": "2026-12-30T20:18:22.216593Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+      "link": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a",
+      "published_at": "2026-12-30T20:00:07Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "abe4e0ba3c",
+      "category": "Good News"
+    },
     {
       "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
       "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
@@ -445,16 +455,6 @@
       "source": "Good Good Good",
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "036254a432",
-      "category": "Good News"
-    },
-    {
-      "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrolog",
-      "published_at": "2026-12-26T11:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "a73ac944f7",
       "category": "Good News"
     },
     {
