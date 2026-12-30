@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:38:22.199358Z",
+  "generated_at": "2026-12-30T16:58:21.891885Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+      "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year’s Eve. Allison, an endurance runn",
+      "published_at": "2026-12-30T16:46:42Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "47b6f18940",
+      "category": "Community"
+    },
     {
       "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
       "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
@@ -445,16 +455,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "a73ac944f7",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 26",
-      "link": "https://www.goodnewsnetwork.org/events061226/",
-      "summary": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 surviving the 10,000-k",
-      "published_at": "2026-12-26T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "4210c410dc",
       "category": "Good News"
     },
     {
