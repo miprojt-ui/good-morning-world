@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:18:21.981558Z",
+  "generated_at": "2026-12-30T16:38:22.199358Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+      "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under t",
+      "published_at": "2026-12-30T16:30:14Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a58e6d43c1",
+      "category": "Planet"
+    },
     {
       "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
       "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
@@ -446,16 +456,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "4210c410dc",
       "category": "Good News"
-    },
-    {
-      "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-      "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-      "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End hel",
-      "published_at": "2026-12-25T19:00:31Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "3d6745fc39",
-      "category": "Community"
     },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
