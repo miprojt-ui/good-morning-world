@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:18:22.216593Z",
+  "generated_at": "2026-12-30T22:58:22.465458Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+      "link": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+      "summary": "AutismCertified, a new online directory, was created by the parent of an autistic child to help other families navigate the world.",
+      "published_at": "2026-12-30T22:46:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "09c10db552",
+      "category": "Good News"
+    },
     {
       "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
       "link": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
@@ -786,16 +796,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "86a215ea36",
       "category": "Animals"
-    },
-    {
-      "title": "A record number of Latinas will serve in Congress",
-      "link": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
-      "summary": "A record-breaking number of Latinas ran for Congress and a record-breaking number won seats in the U.S.",
-      "published_at": "2026-12-07T15:55:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "e385341415",
-      "category": "Good News"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
