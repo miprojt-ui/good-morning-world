@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:58:22.193130Z",
+  "generated_at": "2026-12-30T12:38:22.094377Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+      "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celeb",
+      "published_at": "2026-12-30T12:30:15Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "5e682b617a",
+      "category": "Community"
+    },
     {
       "title": "Good News in History, December 30",
       "link": "https://www.goodnewsnetwork.org/events061230/",
@@ -446,16 +456,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "0e710338b9",
       "category": "Health"
-    },
-    {
-      "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-      "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
-      "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 wint",
-      "published_at": "2026-12-25T14:00:48Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "9e371091d5",
-      "category": "Good News"
     },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
