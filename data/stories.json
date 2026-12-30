@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:38:22.094377Z",
+  "generated_at": "2026-12-30T14:18:21.981558Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+      "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "summary": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2",
+      "published_at": "2026-12-30T14:00:39Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "6372e3f49e",
+      "category": "Good News"
+    },
     {
       "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
       "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
@@ -446,16 +456,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "3d6745fc39",
       "category": "Community"
-    },
-    {
-      "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-      "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-      "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation",
-      "published_at": "2026-12-25T16:30:16Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "0e710338b9",
-      "category": "Health"
     },
     {
       "title": "When Deaf children meet Santa Claus, they typically get a smile and a thumbs-up. This Santa signed back",
