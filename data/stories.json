@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:38:21.974018Z",
+  "generated_at": "2026-12-31T12:38:21.691014Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
+      "link": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "summary": "A woman’s lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes. Tucker just has that about him: one look into the gentle eyes",
+      "published_at": "2026-12-31T12:30:33Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "162d91da8f",
+      "category": "Animals"
+    },
     {
       "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
       "link": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "1aac01e125",
       "category": "Good News"
-    },
-    {
-      "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-      "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
-      "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has",
-      "published_at": "2026-12-26T20:10:48Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "29ee222b8b",
-      "category": "Community"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
