@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:58:22.465458Z",
+  "generated_at": "2026-12-31T08:18:22.090959Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "The Year in Cheer",
+      "link": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+      "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope",
+      "published_at": "2026-12-31T08:00:58Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "9410ba8710",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, December 31",
+      "link": "https://www.goodnewsnetwork.org/events061231/",
+      "summary": "32 years ago today, a strange thing occurred, that isn’t exactly good news, but certainly will make a person think “huh.” On Kiribati, the island nation in the South Pacific, December 31st, 1994, was skipped altogether a",
+      "published_at": "2026-12-31T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "c062729400",
+      "category": "Good News"
+    },
     {
       "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
       "link": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
@@ -448,16 +468,6 @@
       "category": "Good News"
     },
     {
-      "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
-      "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-      "summary": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in ca",
-      "published_at": "2026-12-26T14:51:38Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "14bf734d6c",
-      "category": "Science"
-    },
-    {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
       "summary": "Your weekly roundup of the best good news worth celebrating...",
@@ -775,16 +785,6 @@
       "source": "YES! Magazine",
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "4c1b78e4c0",
-      "category": "Good News"
-    },
-    {
-      "title": "What We’re Reading: Can We End Factory Farming?",
-      "link": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
-      "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here. Free range If most Americans",
-      "published_at": "2026-12-09T14:50:35Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "13f2ecc27c",
       "category": "Good News"
     },
     {
