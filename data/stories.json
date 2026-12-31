@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:58:21.948872Z",
+  "generated_at": "2026-12-31T11:38:21.974018Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
+      "link": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+      "summary": "In 2026, people showed up for others in a packed convention center, on a snowy highway and outside prison gates. These 10 kindness stories, among the year’s most popular on Good News Network, show ordinary helpers and fa",
+      "published_at": "2026-12-31T11:30:11Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "7374830f65",
+      "category": "Kindness"
+    },
     {
       "title": "The Year in Cheer",
       "link": "https://reasonstobecheerful.world/year-in-cheer-2026/",
@@ -456,16 +466,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "29ee222b8b",
       "category": "Community"
-    },
-    {
-      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
-      "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
-      "summary": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-ye",
-      "published_at": "2026-12-26T16:18:55Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "3b5d6e4d21",
-      "category": "Good News"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
