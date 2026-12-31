@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:38:21.691014Z",
+  "generated_at": "2026-12-31T14:18:21.901097Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+      "link": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves. By measuring over 100 years of tr",
+      "published_at": "2026-12-31T14:00:15Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "af41357ec6",
+      "category": "Planet"
+    },
     {
       "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
       "link": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
@@ -455,16 +465,6 @@
       "source": "Good News Network",
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "59fa3e060b",
-      "category": "Good News"
-    },
-    {
-      "title": "Good News in History, December 27",
-      "link": "https://www.goodnewsnetwork.org/events061227/",
-      "summary": "46 years ago today—just three weeks before he was killed—John Lennon released his seventh, and final, studio album: Double Fantasy. It hit No.1 and stayed atop the US charts for 8 weeks, along with its hit song Just Like",
-      "published_at": "2026-12-27T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "1aac01e125",
       "category": "Good News"
     },
     {
