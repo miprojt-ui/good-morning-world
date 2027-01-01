@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:20:10.153786Z",
+  "generated_at": "2027-01-01T08:18:23.397424Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Why Teens Are Becoming Doulas",
+      "link": "https://reasonstobecheerful.world/gen-z-doulas/",
+      "summary": "In high school, Addie Johnston already thought she had her future mapped out: She was going to be a pediatrician. Then, during a hospital rotation in a professional studies program during her junior year of high school,",
+      "published_at": "2027-01-01T08:00:33Z",
+      "source": "Reasons to be Cheerful",
+      "source_homepage": "https://reasonstobecheerful.world/",
+      "id": "02e16b736c",
+      "category": "Good News"
+    },
+    {
+      "title": "Good News in History, January 1",
+      "link": "https://www.goodnewsnetwork.org/events070101/",
+      "summary": "126 years ago today, the Federation of Australia was born. The Constitution of Australia came into force, uniting the 6 colonies of Queensland, New South Wales, Victoria, Tasmania, South Australia, and Western Australia",
+      "published_at": "2027-01-01T08:00:00Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "9084076d21",
+      "category": "Good News"
+    },
     {
       "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
       "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
@@ -458,16 +478,6 @@
       "category": "Good News"
     },
     {
-      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-      "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-      "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago. Covering ​​150 sq.meters, it was discovered in Mieza, inside a ro",
-      "published_at": "2026-12-27T16:39:05Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "eed9841759",
-      "category": "Good News"
-    },
-    {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
       "summary": "Your weekly roundup of the best good news worth celebrating...",
@@ -746,16 +756,6 @@
       "source_homepage": "https://www.goodgoodgood.co/",
       "id": "994918e5fd",
       "category": "Health"
-    },
-    {
-      "title": "Montana’s Speedy New Path to In-Demand Jobs",
-      "link": "https://reasonstobecheerful.world/montana-college-microcredentials/",
-      "summary": "This story was produced by The Hechinger Report, a nonprofit, nonpartisan news outlet focused on education. Shayna McCann felt trapped. The 35-year-old former stay-at-home mom was newly divorced and working a low-paying",
-      "published_at": "2026-12-10T15:53:44Z",
-      "source": "Reasons to be Cheerful",
-      "source_homepage": "https://reasonstobecheerful.world/",
-      "id": "11d6693b1a",
-      "category": "Good News"
     },
     {
       "title": "Electric vehicles are now outselling gasoline cars in Europe",
