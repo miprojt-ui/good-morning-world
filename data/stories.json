@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:38:22.292429Z",
+  "generated_at": "2027-01-01T19:38:23.310324Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,26 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "summary": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year. The young cats were spotted b",
+      "published_at": "2027-01-01T19:30:23Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "3f4bc144dc",
+      "category": "Good News"
+    },
+    {
+      "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+      "link": "https://www.goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+      "summary": "The report comes a few months after GoFundMe celebrated $50 billion raised for individuals and nonprofits.",
+      "published_at": "2027-01-01T19:25:00Z",
+      "source": "Good Good Good",
+      "source_homepage": "https://www.goodgoodgood.co/",
+      "id": "80b2d9b898",
+      "category": "Kindness"
+    },
     {
       "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
       "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
@@ -468,16 +488,6 @@
       "category": "Good News"
     },
     {
-      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-      "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-      "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital. Completed in 2016,",
-      "published_at": "2026-12-28T12:30:19Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "d759282bde",
-      "category": "Planet"
-    },
-    {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
       "link": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
       "summary": "Your weekly roundup of the best good news worth celebrating...",
@@ -786,16 +796,6 @@
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "4c1b78e4c0",
       "category": "Good News"
-    },
-    {
-      "title": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
-      "link": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
-      "summary": "Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.",
-      "published_at": "2026-12-07T20:05:00Z",
-      "source": "Good Good Good",
-      "source_homepage": "https://www.goodgoodgood.co/",
-      "id": "86a215ea36",
-      "category": "Animals"
     },
     {
       "title": "With Dems on the Rise, Organizers Ramp Up Push for Paid Family and Medical Leave",
