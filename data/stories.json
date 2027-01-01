@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:18:22.372424Z",
+  "generated_at": "2027-01-01T17:38:22.292429Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+      "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led b",
+      "published_at": "2027-01-01T17:30:40Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "a9de3b6ced",
+      "category": "Community"
+    },
     {
       "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
       "link": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
@@ -466,16 +476,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "d759282bde",
       "category": "Planet"
-    },
-    {
-      "title": "Good News in History, December 28",
-      "link": "https://www.goodnewsnetwork.org/events061228/",
-      "summary": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for actin",
-      "published_at": "2026-12-28T08:00:00Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "2b7af66e8e",
-      "category": "Good News"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
