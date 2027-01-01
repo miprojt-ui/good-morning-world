@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:38:23.310324Z",
+  "generated_at": "2027-01-01T21:58:21.880679Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -43,10 +43,20 @@
     }
   ],
   "total_fetched": 95,
-  "rejected_titles": 1,
+  "rejected_titles": 0,
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "The US Had Free Higher Education Before. Let’s Demand It Again in 2027.",
+      "link": "https://www.yesmagazine.org/opinion/2027/01/01/the-us-had-free-higher-education-before-lets-demand-it-again-in-2027",
+      "summary": "The gap between the “haves” and the “have nots” has only widened as dollars continue to flow to bloated endowments.",
+      "published_at": "2027-01-01T21:35:01Z",
+      "source": "YES! Magazine",
+      "source_homepage": "https://www.yesmagazine.org/",
+      "id": "2571da9499",
+      "category": "Good News"
+    },
     {
       "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
       "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
@@ -836,16 +846,6 @@
       "source_homepage": "https://www.yesmagazine.org/",
       "id": "e31a568cd3",
       "category": "Health"
-    },
-    {
-      "title": "The Fight Against Big Tech’s AI Takeover Must Continue Past the Midterms",
-      "link": "https://www.yesmagazine.org/opinion/2026/11/07/the-fight-against-big-techs-ai-takeover-must-continue-past-the-midterms",
-      "summary": "The midterms are just the start. Labor struggles and grassroots coalitions show a path forward for anti-AI organizers.",
-      "published_at": "2026-11-08T01:52:40Z",
-      "source": "YES! Magazine",
-      "source_homepage": "https://www.yesmagazine.org/",
-      "id": "8fa2cd249d",
-      "category": "Good News"
     }
   ]
 }
