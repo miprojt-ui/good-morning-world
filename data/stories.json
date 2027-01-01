@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:18:22.647223Z",
+  "generated_at": "2027-01-01T14:18:22.372424Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+      "link": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "summary": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in g",
+      "published_at": "2027-01-01T14:00:39Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "494c792e4b",
+      "category": "Community"
+    },
     {
       "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
       "link": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
@@ -466,16 +476,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "2b7af66e8e",
       "category": "Good News"
-    },
-    {
-      "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-      "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
-      "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing sce",
-      "published_at": "2026-12-27T23:04:42Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "a071a67942",
-      "category": "Community"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
