@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:18:23.397424Z",
+  "generated_at": "2027-01-01T12:18:22.647223Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+      "link": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+      "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle s",
+      "published_at": "2027-01-01T12:00:17Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "b2d99e5355",
+      "category": "Community"
+    },
     {
       "title": "Why Teens Are Becoming Doulas",
       "link": "https://reasonstobecheerful.world/gen-z-doulas/",
@@ -466,16 +476,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "a071a67942",
       "category": "Community"
-    },
-    {
-      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-      "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
-      "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized sw",
-      "published_at": "2026-12-27T19:28:23Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "34e127c7b4",
-      "category": "Good News"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
