@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:58:21.880679Z",
+  "generated_at": "2027-01-02T11:18:22.573379Z",
   "sources": [
     {
       "name": "Good News Network",
@@ -47,6 +47,16 @@
   "story_count": 80,
   "method": "Public RSS feeds; headlines with tragedy/outrage words held back; duplicates merged by title and link; summaries truncated; every card links to the original publisher.",
   "stories": [
+    {
+      "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+      "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-1-2-2027/",
+      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrolog",
+      "published_at": "2027-01-02T11:00:02Z",
+      "source": "Good News Network",
+      "source_homepage": "https://www.goodnewsnetwork.org/",
+      "id": "6aae6ab9ae",
+      "category": "Good News"
+    },
     {
       "title": "The US Had Free Higher Education Before. Let’s Demand It Again in 2027.",
       "link": "https://www.yesmagazine.org/opinion/2027/01/01/the-us-had-free-higher-education-before-lets-demand-it-again-in-2027",
@@ -486,16 +496,6 @@
       "source_homepage": "https://www.goodnewsnetwork.org/",
       "id": "40c43835f4",
       "category": "Animals"
-    },
-    {
-      "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
-      "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
-      "summary": "With a new year on the way, many need a reminder that it’s never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University of Central Florida’s",
-      "published_at": "2026-12-28T13:21:11Z",
-      "source": "Good News Network",
-      "source_homepage": "https://www.goodnewsnetwork.org/",
-      "id": "292b668931",
-      "category": "Good News"
     },
     {
       "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
